@@ -1,0 +1,11 @@
+# Core ML/DS libraries
+numpy
+pandas
+scikit-learn
+
+# PyTorch and PyTorch Geometric
+torch
+torch_geometric
+
+# For downloading the dataset
+causaldata
